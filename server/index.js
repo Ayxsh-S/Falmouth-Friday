@@ -5,7 +5,7 @@ import { createStore } from './store.js';
 import { createStripe } from './stripe.js';
 
 const dir = (path) => fileURLToPath(new URL(path, import.meta.url));
-const { STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET, NODE_ENV, PORT = '3000' } = process.env;
+const { STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET, NODE_ENV, BASE_URL, PORT = '3000' } = process.env;
 if (Boolean(STRIPE_SECRET_KEY) !== Boolean(STRIPE_WEBHOOK_SECRET)) {
     throw new Error(
         'Configure both STRIPE_SECRET_KEY and STRIPE_WEBHOOK_SECRET.'
