@@ -31,7 +31,7 @@ createApp({
     demo,
     baseUrl,
     publicDir: dir('../dist'),
-}).listen(Number(PORT), () => {
+}).listen(Number(PORT), '0.0.0.0', () => {
     console.log(
         `API running on port ${PORT} (${stripe ? 'Stripe' : demo ? 'demo payments' : 'payments disabled'})`
     );
