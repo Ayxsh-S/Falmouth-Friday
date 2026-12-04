@@ -160,7 +160,7 @@ export function createApp({ store, stripe, demo, publicDir, baseUrl, secret = ra
     };
     try {
       const url = new URL(req.url, 'http://localhost');
-      if (req.method === 'POST' && url.pathname === 'POST' && url.pathname === '/api/stripe-webhook') {
+      if (req.method === 'POST' && url.pathname === '/api/stripe-webhook') {
         if (!stripe) {
           throw new HttpError(503, 'Stripe is not configured');
         }
@@ -176,7 +176,7 @@ export function createApp({ store, stripe, demo, publicDir, baseUrl, secret = ra
           throw new HttpError(400, 'Invalid Stripe signature');
         }
         const session = event.data.object;
-        if (event.type === 'checkout-session.completed' || event.type === 'checkout-session.async_payment_succeeded') {
+        if (event.type === 'checkout.session.completed' || event.type === 'checkout.session.async_payment_succeeded') {
           await issueIfPaid(session);
         }
         if (event.type === 'checkout.session.async_payment_failed' || event.type === 'checkout.session.expired') {
