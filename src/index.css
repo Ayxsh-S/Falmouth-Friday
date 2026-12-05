@@ -62,9 +62,9 @@ button:focus-visible { outline: 1px solid var(--pearl); outline-offset: 4px; }
 .primary:active:not(:disabled), .secondary:active { transform: scale(.985); }
 .primary:disabled { color: rgb(242 236 228 / .42); background: rgb(255 240 230 / .06); box-shadow: inset 0 0 0 1px var(--hairline); cursor: default; }
 .secondary { color: var(--champagne); background: transparent; border: 1px solid rgb(216 191 148 / .6); }
-.back { align-self: flex-start; display: flex; align-items: center; gap: 10px; margin-left: -4px; padding: 0 4px; background: none; border: 0; color: var(--smoke); font-weight: 450; font-size: 13px; }
-.back::before { content: ''; width: 7px; height: 7px; border-left: 1px solid currentColor; border-bottom: 1px solid currentColor; rotate: 45deg; }
-.back:hover { color: var(--pearl); }
+button.back { align-self: flex-start; display: flex; align-items: center; gap: 10px; margin-left: -4px; padding: 0 4px; background: none; border: 0; color: var(--smoke); font-weight: 450; font-size: 13px; }
+button.back::before { content: ''; width: 7px; height: 7px; border-left: 1px solid currentColor; border-bottom: 1px solid currentColor; rotate: 45deg; }
+button.back:hover { color: var(--pearl); }
 
 .error { color: #f3b4b8; font-weight: 450; font-size: 13px; margin-top: 14px; }
 .error:empty { margin: 0; }
