@@ -198,7 +198,7 @@ export function createApp({ store, stripe, demo, publicDir, baseUrl, secret = ra
       send(200, await route({ url, body, ip: req.socket.remoteAddress }));
     } catch (error) {
       if (!error.status) console.error(error);
-      send(error.status ?? 500, { error: error.status ? error.message : `DEBUG: ${error.message}` });
+      send(error.status ?? 500, { error: error.status ? error.message : 'Something went wrong. Try again.' });
     }
   });
 }
