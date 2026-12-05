@@ -14,7 +14,7 @@ export default function BuyPage({ event, person, onDemo, onTicket }) {
     });
     return (
         <>
-            <Heading>Yay!!! You're on the list!</Heading>
+            <Heading>You're on the list!</Heading>
             <div className="hero"><Ticket event={event} name={person.name} /></div>
             <p className="error" role="alert">{error}</p>
             <div className="actions">
