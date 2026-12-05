@@ -1,9 +1,18 @@
 [
     {"id": "g1", "firstName": "Rasshmika", "surname": "Nantha-Kumar"},
     {"id": "g2", "firstName": "Antony", "surname": "Lin"},
-    {"id": "g3", "firstName": "Bob", "surname": "D"},
-    {"id": "g4", "firstName": "Bob2", "surname": "X"},
-    {"id": "g5", "firstName": "Bob3", "surname": "X"},
+    {"id": "g3", "firstName": "Zhi-Hung", "surname": "Sia"},
+    {"id": "g4", "firstName": "Yuming", "surname": "Huang"},
+    {"id": "g5", "firstName": "Chloe", "surname": "Lim"},
     {"id": "g6", "firstName": "Justin", "surname": "Khoo-Jon-Le"},
-    {"id": "g7", "firstName": "Test", "surname": "test"}
+    {"id": "g7", "firstName": "Khairina", "surname": "binti-Zulkifli"},
+    {"id": "g8", "firstName": "Dania", "surname": "binti-Cik-Faizal"},
+    {"id": "g9", "firstName": "Suanne", "surname": "Yap"},
+    {"id": "g10", "firstName": "Alwaleed", "surname": "Salem"},
+    {"id": "g11", "firstName": "Harshith", "surname": "Sharavana"},
+    {"id": "g12", "firstName": "Rohan", "surname": "Sharma"},
+    {"id": "g13", "firstName": "Lancelot", "surname": "Lei"},
+    {"id": "g14", "firstName": "Kenny", "surname": "Zhou"},
+    {"id": "g15", "firstName": "Joanne", "surname": "Ting"},
+    {"id": "g16", "firstName": "James", "surname": "Wong"}
 ]
